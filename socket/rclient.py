@@ -3,7 +3,7 @@ import subprocess
 
 COMMAND = ["whoami"]
 
-HOST = "192.168.20.21"
+HOST = "192.168.0.181"
 PORT = 4444
 
 command = "hostname"

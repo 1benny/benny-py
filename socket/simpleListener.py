@@ -17,8 +17,11 @@ def startListener():
         with conn:
             print(f"listener at {addr} connected")
             data = conn.recv(4096).decode().strip()
+            
             print(f"received >> {data}")
             conn.sendall(b"\nhost waiting\n...")
+
+
 
 try:
     startListener()
